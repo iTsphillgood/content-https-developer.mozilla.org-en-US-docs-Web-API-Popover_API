@@ -1,0 +1,53 @@
+{
+  "clusters": [
+    {
+      "id": "A",
+      "name": "Modellspecifika Sidor (Transaktion)",
+      "intent": "Köp/Leasing",
+      "pages": [
+        { "slug": "iveco-daily-35s14-pris-leasing", "title": "Iveco Daily 35S14 Pris & Leasingkalkyl", "keyword": "iveco daily leasing" },
+        { "slug": "nya-iveco-daily-2025-specs", "title": "Nya Iveco Daily 2025 - Tekniska Specifikationer", "keyword": "iveco daily 2025 data" },
+        { "slug": "iveco-daily-7-ton-chassi", "title": "Iveco Daily 7-ton Chassi - Lastvikt & C1", "keyword": "lätt lastbil 7 ton" },
+        { "slug": "isuzu-dmax-xrx-double-cab", "title": "Isuzu D-Max XRX Double Cab - Privatleasing & Företag", "keyword": "isuzu d-max xrx pris" },
+        { "slug": "isuzu-dmax-cng-skattefri", "title": "Isuzu D-Max CNG - Skattebefriad Arbetsbil", "keyword": "isuzu d-max cng skatt" },
+        { "slug": "iveco-edaily-rackvidd", "title": "Iveco eDaily Räckviddstest - Verklig Körning", "keyword": "iveco elbil räckvidd" },
+        { "slug": "iveco-daily-4x4-offroad", "title": "Iveco Daily 4x4 - Offroad Transportbil för Entreprenad", "keyword": "iveco daily 4x4 pris" },
+        { "slug": "isuzu-dmax-at35-arctic-trucks", "title": "Isuzu D-Max AT35 Arctic Trucks", "keyword": "isuzu arctic trucks sverige" },
+        { "slug": "iveco-daily-skapbil-lift", "title": "Iveco Daily Skåpbil med Bakgavellyft", "keyword": "lastbil med bakgavellyft b-kort" },
+        { "slug": "isuzu-dmax-single-cab-work", "title": "Isuzu D-Max Single Cab - Den ultimata arbetsbilen", "keyword": "pickup 2-dörrars flak" }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Jämförelser & Rådgivning (Utbildning)",
+      "intent": "Information/Jämförelse",
+      "pages": [
+        { "slug": "iveco-daily-vs-mercedes-sprinter", "title": "Iveco Daily vs Mercedes Sprinter: Vilken har bäst lastvikt?", "keyword": "iveco daily vs sprinter" },
+        { "slug": "isuzu-dmax-vs-vw-amarok", "title": "Isuzu D-Max vs VW Amarok: Dragvikt och TCO", "keyword": "isuzu d-max eller amarok" },
+        { "slug": "vanliga-fel-iveco-daily", "title": "Vanliga fel på Iveco Daily och hur du undviker dem", "keyword": "iveco daily problem" },
+        { "slug": "adblue-problem-isuzu-dmax", "title": "AdBlue-systemet på Isuzu D-Max - Guide", "keyword": "isuzu d-max adblue" },
+        { "slug": "kora-tung-lastbil-b-korkort", "title": "Guide: Köra tung lastbil på B-körkort - Vad gäller?", "keyword": "lastbil b-körkort regler" },
+        { "slug": "biogas-vs-el-transportbilar", "title": "Biogas eller El? Välj rätt bränsle för Stockholms Miljözoner", "keyword": "miljözon 3 stockholm lastbil" },
+        { "slug": "serviceavtal-iveco-daily", "title": "Serviceavtal Iveco Daily - Vad ingår hos Kihlströms?", "keyword": "serviceavtal lastbil pris" },
+        { "slug": "skatt-diesel-pickup-2025", "title": "Fordonsskatt Diesel Pickup 2025 - Så sparar du pengar", "keyword": "skatt pickup 2025" }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Geografiska & Tjänster (Lokal SEO)",
+      "intent": "Boka/Hitta",
+      "pages": [
+        { "slug": "lastbilsverkstad-jour-stockholm", "title": "Lastbilsverkstad med Dygnet-Runt Jour i Stockholm", "keyword": "lastbilsverkstad jour stockholm" },
+        { "slug": "iveco-service-spanga", "title": "Iveco Service Spånga - Auktoriserad Verkstad", "keyword": "iveco verkstad spånga" },
+        { "slug": "isuzu-service-smista", "title": "Isuzu Service Smista - Boka Tid Online", "keyword": "isuzu verkstad smista" },
+        { "slug": "kopa-transportbil-sodra-stockholm", "title": "Köpa Transportbil i Södra Stockholm - Kihlströms Segeltorp", "keyword": "transportbilar stockholm" },
+        { "slug": "mobil-dackjour-lastbil", "title": "Mobil Däckjour för Lastbilar Stockholm - 24/7 Assistans", "keyword": "däckjour lastbil stockholm" }
+      ]
+    }
+  ],
+  "meta": {
+    "total_pages": 60,
+    "strategy": "Dominera sökresultat för specifika köpintentioner och lokala sökningar.",
+    "notes": "Listan ovan är ett urval av de viktigaste sidorna för MVP."
+  }
+}
